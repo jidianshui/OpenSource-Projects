@@ -1,2 +1,11 @@
-# OpenSource-Projects
-个人开源项目合集 | Embedded systems, electronics and software projects
+# 开源项目库 | OpenSource Projects
+
+个人电子设计、嵌入式开发及软件项目合集。每个项目独立存放，便于查找、下载、维护与版本追踪。
+
+## 项目列表
+
+| 项目 | 主要器件 | 当前版本 |
+| --- | --- | --- |
+| [STM32 心率血氧检测仪](STM32-MAX30102/) | STM32F103C8T6、MAX30102、OLED | V1.0 |
+
+各项目的使用说明见对应目录。第三方组件保留原有版权及许可说明。

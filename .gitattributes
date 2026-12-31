@@ -1,0 +1,2 @@
+# Keep original firmware file bytes (including original line endings).
+STM32-MAX30102/** -text
